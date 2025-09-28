@@ -1,14 +1,12 @@
 
 const { app, BrowserWindow } = require("electron");
 
-// ตัวแปรเก็บ window
 let mainWindow;
 
-// ฟังก์ชันสร้าง window
 function createWindow() {
   console.log("🚀 กำลังสร้าง window...");
 
-  // สร้าง browser window
+  
   mainWindow = new BrowserWindow({
     width: 800, // ความกว้าง
     height: 600, // ความสูง

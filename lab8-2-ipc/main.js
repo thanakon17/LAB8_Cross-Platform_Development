@@ -25,7 +25,7 @@ function createWindow() {
   console.log("✅ [MAIN] สร้าง window สำเร็จ");
 }
 
-// ===== IPC HANDLERS =====
+
 
 // 📨 Handler สำหรับรับข้อความ
 ipcMain.handle("send-message", (event, message) => {

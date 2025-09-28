@@ -24,7 +24,7 @@ function createTray() {
       trayIcon = nativeImage.createEmpty();
     }
 
-    // สำหรับ macOS
+    
     if (process.platform === "darwin") {
       trayIcon = trayIcon.resize({ width: 16, height: 16 });
       trayIcon.setTemplateImage(true); // monochrome บน macOS
